@@ -1,0 +1,13 @@
+# 凭据与本机数据：绝不进仓库
+data/
+lib/
+*.so
+*.pem
+.env
+config.yaml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
